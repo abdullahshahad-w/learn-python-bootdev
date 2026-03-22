@@ -1,0 +1,3 @@
+# If no exceptions are raised in the try block...
+
+# Ans: ...the except block won't execute

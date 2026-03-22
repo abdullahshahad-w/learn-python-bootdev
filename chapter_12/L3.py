@@ -1,0 +1,3 @@
+# If an exception is raised outside of a try block...
+
+# Ans: ...the program crashes and prints the exception
